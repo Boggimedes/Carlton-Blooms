@@ -37,3 +37,14 @@ maps. Without that rewrite the sites sharing the box overwrite each other's bund
 
 Commit both repos: this one so the source matches what shipped, `boggs-tech` so the
 box can serve it. See `boggs-tech/docs/multisite.md` for the whole arrangement.
+
+## Content that is not in this repo
+
+The Photos page's albums and the blog are edited at carltonblooms.org/admin and fetched at
+runtime (`src/lib/content.ts`). Adding a photo or a post needs no build or deploy.
+`boggs-tech/docs/multisite.md#carlton-blooms-admin` has the server side.
+
+`npm run dev` proxies `/api` and `/storage` to the live site. Point it at a local
+boggs-tech with `CARLTON_API=http://127.0.0.1:8077 CARLTON_API_HOST=carltonblooms.test`.
+The Lovable preview has no `/api`, so its Photos page shows the load-failed message.
+
