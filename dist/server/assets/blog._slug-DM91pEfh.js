@@ -1,4 +1,4 @@
-import { a as usePost, n as Route, r as postDate } from "./router-D8uAojxo.js";
+import { a as usePost, n as Route, r as postDate } from "./router-CdLvjvBy.js";
 import { useEffect } from "react";
 import { Link } from "@tanstack/react-router";
 import { Fragment, jsx, jsxs } from "react/jsx-runtime";

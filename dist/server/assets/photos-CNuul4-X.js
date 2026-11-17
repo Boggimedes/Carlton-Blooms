@@ -1,4 +1,4 @@
-import { i as useAlbums, s as Button } from "./router-D8uAojxo.js";
+import { i as useAlbums, s as Button } from "./router-CdLvjvBy.js";
 import { Link } from "@tanstack/react-router";
 import { jsx, jsxs } from "react/jsx-runtime";
 import { ArrowRight, Bug, Camera, Flower2, Heart, Leaf, PartyPopper, Shovel, Sprout, Sun, Users } from "lucide-react";

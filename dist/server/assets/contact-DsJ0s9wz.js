@@ -88,9 +88,9 @@ function ContactPage() {
 										className: "font-medium text-foreground",
 										children: "Email"
 									}), /* @__PURE__ */ jsx("a", {
-										href: "mailto:robin.geck@icloud.com",
+										href: "mailto:carltonblooms@icloud.com",
 										className: "text-muted-foreground hover:text-sage-dark hover:underline",
-										children: "robin.geck@icloud.com"
+										children: "carltonblooms@icloud.com"
 									})] })]
 								}),
 								/* @__PURE__ */ jsxs("li", {

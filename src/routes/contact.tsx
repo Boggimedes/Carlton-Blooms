@@ -90,10 +90,10 @@ function ContactPage() {
                   <div>
                     <p className="font-medium text-foreground">Email</p>
                     <a
-                      href="mailto:robin.geck@icloud.com"
+                      href="mailto:carltonblooms@icloud.com"
                       className="text-muted-foreground hover:text-sage-dark hover:underline"
                     >
-                      robin.geck@icloud.com
+                      carltonblooms@icloud.com
                     </a>
                   </div>
                 </li>
