@@ -12,7 +12,7 @@ export function Footer() {
               <span className="font-serif text-xl font-semibold">Carlton Pollinator Project</span>
             </Link>
             <p className="max-w-xs leading-relaxed text-cream/90">
-              Restoring Native Ecology one plant at a time in Carlton, Oregon.
+              Restoring Native Habitats one plant at a time in Carlton, Oregon.
             </p>
             <ul className="space-y-3 text-sm text-cream/90">
               <li className="flex items-start gap-3">
@@ -75,7 +75,7 @@ export function Footer() {
 
         <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-cream/10 pt-8 text-sm text-cream/80 md:flex-row">
           <p>© 2026 Carlton Pollinator Project ~ Community creating vibrancy and beauty</p>
-          <p>Restoring Native Ecology in Carlton, Oregon</p>
+          <p>Restoring Native Habitats in Carlton, Oregon</p>
         </div>
       </div>
     </footer>

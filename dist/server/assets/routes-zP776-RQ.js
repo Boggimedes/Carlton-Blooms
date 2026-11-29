@@ -1,4 +1,4 @@
-import { s as Button } from "./router-CdLvjvBy.js";
+import { s as Button } from "./router-DIBFOWo-.js";
 import { n as beetopia_after_default, r as volunteers_group_default, t as hawn_creek_park_default } from "./hawn-creek-park-BYIE17JM.js";
 import { Link } from "@tanstack/react-router";
 import { jsx, jsxs } from "react/jsx-runtime";
@@ -35,7 +35,7 @@ function HomePage() {
 								}),
 								/* @__PURE__ */ jsx("h1", {
 									className: "mt-6 font-serif text-4xl font-semibold leading-tight text-foreground sm:text-5xl lg:text-6xl",
-									children: "Restoring Native Ecology"
+									children: "Restoring Native Habitats"
 								}),
 								/* @__PURE__ */ jsxs("p", {
 									className: "mt-6 text-lg leading-relaxed text-muted-foreground sm:text-xl",

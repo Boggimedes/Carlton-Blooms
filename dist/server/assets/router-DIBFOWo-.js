@@ -301,7 +301,7 @@ function Footer() {
 							}),
 							/* @__PURE__ */ jsx("p", {
 								className: "max-w-xs leading-relaxed text-cream/90",
-								children: "Restoring Native Ecology one plant at a time in Carlton, Oregon."
+								children: "Restoring Native Habitats one plant at a time in Carlton, Oregon."
 							}),
 							/* @__PURE__ */ jsxs("ul", {
 								className: "space-y-3 text-sm text-cream/90",
@@ -401,7 +401,7 @@ function Footer() {
 				]
 			}), /* @__PURE__ */ jsxs("div", {
 				className: "mt-12 flex flex-col items-center justify-between gap-4 border-t border-cream/10 pt-8 text-sm text-cream/80 md:flex-row",
-				children: [/* @__PURE__ */ jsx("p", { children: "© 2026 Carlton Pollinator Project ~ Community creating vibrancy and beauty" }), /* @__PURE__ */ jsx("p", { children: "Restoring Native Ecology in Carlton, Oregon" })]
+				children: [/* @__PURE__ */ jsx("p", { children: "© 2026 Carlton Pollinator Project ~ Community creating vibrancy and beauty" }), /* @__PURE__ */ jsx("p", { children: "Restoring Native Habitats in Carlton, Oregon" })]
 			})]
 		})
 	});
@@ -487,7 +487,7 @@ var Route$7 = createRootRouteWithContext()({
 			{ title: "Carlton Pollinator Project" },
 			{
 				name: "description",
-				content: "Restoring Native Ecology in Carlton, Oregon through local planting projects and ecology-based educational classes."
+				content: "Restoring Native Habitats in Carlton, Oregon through local planting projects and ecology-based educational classes."
 			},
 			{
 				name: "author",
@@ -499,7 +499,7 @@ var Route$7 = createRootRouteWithContext()({
 			},
 			{
 				property: "og:description",
-				content: "Restoring Native Ecology in Carlton, Oregon through local planting projects and ecology-based educational classes."
+				content: "Restoring Native Habitats in Carlton, Oregon through local planting projects and ecology-based educational classes."
 			},
 			{
 				property: "og:type",
@@ -562,17 +562,17 @@ function RootComponent() {
 }
 //#endregion
 //#region src/routes/index.tsx
-var $$splitComponentImporter$6 = () => import("./routes-CtGKC-W0.js");
+var $$splitComponentImporter$6 = () => import("./routes-zP776-RQ.js");
 var Route$6 = createFileRoute("/")({
 	head: () => ({ meta: [
-		{ title: "Carlton Pollinator Project — Restoring Native Ecology" },
+		{ title: "Carlton Pollinator Project — Restoring Native Habitats" },
 		{
 			name: "description",
 			content: "The Carlton Pollinator Project partners with Carlton neighbors and community resources to support pollinators and wildlife through local restoration projects and ecology-based classes."
 		},
 		{
 			property: "og:title",
-			content: "Carlton Pollinator Project — Restoring Native Ecology"
+			content: "Carlton Pollinator Project — Restoring Native Habitats"
 		},
 		{
 			property: "og:description",
@@ -591,7 +591,7 @@ var Route$6 = createFileRoute("/")({
 });
 //#endregion
 //#region src/routes/contact.tsx
-var $$splitComponentImporter$5 = () => import("./contact-DsJ0s9wz.js");
+var $$splitComponentImporter$5 = () => import("./contact-HtTczOsr.js");
 var Route$5 = createFileRoute("/contact")({
 	head: () => ({ meta: [
 		{ title: "Contact Us — Carlton Pollinator Project" },
@@ -649,7 +649,7 @@ var Route$4 = createFileRoute("/donate")({
 });
 //#endregion
 //#region src/routes/our-projects.tsx
-var $$splitComponentImporter$3 = () => import("./our-projects-BU0elbB-.js");
+var $$splitComponentImporter$3 = () => import("./our-projects-CMmuK2iy.js");
 var Route$3 = createFileRoute("/our-projects")({
 	head: () => ({ meta: [
 		{ title: "Our Projects — Carlton Pollinator Project" },
@@ -678,7 +678,7 @@ var Route$3 = createFileRoute("/our-projects")({
 });
 //#endregion
 //#region src/routes/photos.tsx
-var $$splitComponentImporter$2 = () => import("./photos-CNuul4-X.js");
+var $$splitComponentImporter$2 = () => import("./photos-Dv9blVmE.js");
 var Route$2 = createFileRoute("/photos")({
 	head: () => ({ meta: [
 		{ title: "Photos — Carlton Pollinator Project" },
@@ -707,7 +707,7 @@ var Route$2 = createFileRoute("/photos")({
 });
 //#endregion
 //#region src/routes/blog.index.tsx
-var $$splitComponentImporter$1 = () => import("./blog.index-DHqf79Kn.js");
+var $$splitComponentImporter$1 = () => import("./blog.index-CcFlePOs.js");
 var Route$1 = createFileRoute("/blog/")({
 	head: () => ({ meta: [
 		{ title: "Blog — Carlton Pollinator Project" },
@@ -728,7 +728,7 @@ var Route$1 = createFileRoute("/blog/")({
 });
 //#endregion
 //#region src/routes/blog.$slug.tsx
-var $$splitComponentImporter = () => import("./blog._slug-DM91pEfh.js");
+var $$splitComponentImporter = () => import("./blog._slug-BR15apEE.js");
 var Route = createFileRoute("/blog/$slug")({ component: lazyRouteComponent($$splitComponentImporter, "component") });
 //#endregion
 //#region src/routeTree.gen.ts

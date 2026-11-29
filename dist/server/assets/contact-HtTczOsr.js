@@ -22,7 +22,7 @@ function ContactPage() {
 					}),
 					/* @__PURE__ */ jsx("p", {
 						className: "mx-auto mt-5 max-w-2xl text-lg text-muted-foreground",
-						children: "We would love to hear from you. Reach out to volunteer, join a class, donate, or learn more about how we are restoring native ecology in Carlton."
+						children: "We would love to hear from you. Reach out to volunteer, join a class, donate, or learn more about how we are restoring native habitats in Carlton."
 					})
 				]
 			})

@@ -20,13 +20,13 @@ import hawnCreekChannel from "@/assets/hawn-creek-channel.jpg";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Carlton Pollinator Project — Restoring Native Ecology" },
+      { title: "Carlton Pollinator Project — Restoring Native Habitats" },
       {
         name: "description",
         content:
           "The Carlton Pollinator Project partners with Carlton neighbors and community resources to support pollinators and wildlife through local restoration projects and ecology-based classes.",
       },
-      { property: "og:title", content: "Carlton Pollinator Project — Restoring Native Ecology" },
+      { property: "og:title", content: "Carlton Pollinator Project — Restoring Native Habitats" },
       {
         property: "og:description",
         content:
@@ -52,7 +52,7 @@ function HomePage() {
                 Carlton Pollinator Project
               </div>
               <h1 className="mt-6 font-serif text-4xl font-semibold leading-tight text-foreground sm:text-5xl lg:text-6xl">
-                Restoring Native Ecology
+                Restoring Native Habitats
               </h1>
               <p className="mt-6 text-lg leading-relaxed text-muted-foreground sm:text-xl">
                 Growing wildlife habitat{" "}
