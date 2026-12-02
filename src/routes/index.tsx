@@ -151,7 +151,7 @@ function HomePage() {
             />
             <FactCard
               icon={<Leaf className="h-6 w-6" />}
-              text="They are responsible for the reproduction of 80% of flowering plants worldwide."
+              text="They are responsible for the reproduction of 90% of flowering plants worldwide."
             />
             <FactCard
               icon={<HeartHandshake className="h-6 w-6" />}
@@ -171,13 +171,18 @@ function HomePage() {
           <div className="grid gap-12 lg:grid-cols-2 lg:items-center">
             <div>
               <h2 className="font-serif text-3xl font-semibold text-foreground sm:text-4xl">
-                Insect Decline
+                Why All Insects Matter
               </h2>
               <p className="mt-6 text-lg leading-relaxed text-muted-foreground">
-                Insects are crucial to our ecosystems—they support pollination, regenerate soil and
-                significantly contribute to the food web—but insects are in trouble. Habitat loss,
-                pesticide use and pollution, climate change and invasive species have all had a
-                devastating impact on our bee and insect populations. They need our help.
+                Insects are the mechanics and bio-engineers of our terrestrial ecosystems, quietly
+                sustaining life as we know it. Roughly 90% of flowering plants depend on insects for
+                reproduction. Insects cycle nutrients back into the soil and serve as a nutrient-dense
+                food source for countless animals.
+              </p>
+              <p className="mt-4 text-lg leading-relaxed text-muted-foreground">
+                But insect populations are sharply declining—studies show we have lost 27% of our
+                insects over the last 30 years. Habitat loss plays a significant role in this decline.
+                If you have a pot, a porch or a patch of ground, you can make a difference.
               </p>
             </div>
             <div className="rounded-3xl border border-border bg-muted/50 p-8 shadow-sm">
